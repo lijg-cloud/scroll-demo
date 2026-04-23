@@ -429,7 +429,7 @@ export default function Algorithm() {
     setActiveId(id);
     const element = itemRefs.current[id];
     if (element) {
-      element.scrollIntoView({ behavior: "smooth", block: "center" });
+      element.scrollIntoView({ behavior: "smooth", block: "start" });
     }
   };
 
