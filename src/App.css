@@ -1,0 +1,103 @@
+/* ============================================
+   全局重置
+   ============================================ */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: #f5f5f5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ============================================
+   App Shell 布局（带底部TabBar）
+   ============================================ */
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  background: #fff;
+}
+
+/* 手机版布局 */
+@media (max-width: 767px) {
+  .app-shell {
+    max-width: 500px;
+    margin: 0 auto;
+    box-shadow: 0 0 30px rgba(0,0,0,0.08);
+  }
+}
+
+/* 电脑版布局 */
+@media (min-width: 768px) {
+  .app-shell {
+    margin: 20px auto;
+    height: calc(100vh - 40px);
+    max-width: 1200px;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid #eee;
+    box-shadow: 0 0 30px rgba(0,0,0,0.08);
+  }
+}
+
+/* ---- 路由内容区 ---- */
+.route-content {
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ============================================
+   列表通用样式（各案例共用）
+   ============================================ */
+
+.list-item {
+  display: flex;
+  align-items: center;
+  padding: 14px 16px;
+  margin-bottom: 10px;
+  background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  border-left: 3px solid #667eea;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.list-item:hover {
+  transform: translateX(4px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.item-avatar {
+  width: 44px; height: 44px;
+  border-radius: 22px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex; align-items: center; justify-content: center;
+  color: white; font-weight: bold; font-size: 16px;
+  margin-right: 14px; flex-shrink: 0;
+}
+
+.item-content h3 { font-size: 15px; color: #333; margin-bottom: 4px; }
+.item-content p   { font-size: 13px; color: #888; }
+
+.loading-text,
+.no-more-text {
+  text-align: center; padding: 18px; color: #aaa; font-size: 14px;
+}
+
+.loading-spinner { text-align: center; padding: 20px; color: #667eea; }
+.example-wrapper h2 { font-size: 18px; color: #333; margin-bottom: 4px; }

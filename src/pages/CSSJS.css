@@ -1,0 +1,586 @@
+/* ============================================ CSS/JS页面样式 ============================================ */
+
+.page-cssjs {
+  display: flex;
+  height: 100%;
+  background: #fafafa;
+}
+
+/* ---- 左侧列表 ---- */
+.cssjs-left {
+  width: 20%;
+  background: #fff;
+  border-right: 1px solid #eee;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.cssjs-left-header {
+  padding: 16px 14px;
+  border-bottom: 1px solid #eee;
+  background: #f8f9fa;
+}
+
+.cssjs-left-header h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #333;
+  margin: 0;
+}
+
+.cssjs-left-list {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.cssjs-left-item {
+  padding: 12px 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border-left: 3px solid transparent;
+}
+
+.cssjs-left-item:hover {
+  background: #f5f6fa;
+}
+
+.cssjs-left-item.active {
+  background: #eef1ff;
+  border-left-color: #667eea;
+}
+
+.cssjs-left-item-name {
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #555;
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.cssjs-left-item.active .cssjs-left-item-name {
+  color: #667eea;
+  font-weight: 600;
+}
+
+/* 手机端：顶部横滑选项 */
+.cssjs-mobile-header {
+  display: none;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  padding: 10px 0;
+}
+
+.cssjs-mobile-tabs {
+  display: flex;
+  overflow-x: auto;
+  padding: 0 14px;
+  gap: 12px;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.cssjs-mobile-tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.cssjs-mobile-tab {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.cssjs-mobile-tab:hover {
+  background: #f5f6fa;
+}
+
+.cssjs-mobile-tab.active {
+  background: #eef1ff;
+  color: #667eea;
+  font-weight: 600;
+}
+
+.cssjs-mobile-tab-name {
+  font-size: 12px;
+}
+
+/* ---- 右侧内容 ---- */
+.cssjs-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #fafafa;
+}
+
+.cssjs-right-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px;
+  background: #fafafa;
+}
+
+.cssjs-item {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  border: 1px solid #ebedf0;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.cssjs-item-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #333;
+  margin: 0 0 12px 0;
+}
+
+.cssjs-item-desc {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.5;
+  margin-bottom: 16px;
+  padding: 10px 12px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border-left: 3px solid #667eea;
+}
+
+/* Demo 样式 */
+.cssjs-item-demo {
+  margin: 16px 0;
+  padding: 16px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border: 1px solid #eee;
+}
+
+.demo-container h4 {
+  margin: 0 0 12px 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* 居中布局 Demo */
+.demo-box {
+  height: 100px;
+  background: #eef1ff;
+  border: 2px dashed #667eea;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.demo-flex {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.demo-position {
+  position: relative;
+}
+
+.demo-position .demo-child {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.demo-grid {
+  display: grid;
+  place-items: center;
+}
+
+.demo-child {
+  padding: 10px 20px;
+  background: #667eea;
+  color: white;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+/* 双飞翼布局 Demo */
+.flying-wing-container {
+  padding-left: 80px;
+  padding-right: 80px;
+  min-height: 100px;
+  background: #f5f6fa;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.flying-wing-middle {
+  float: left;
+  width: 100%;
+  height: 70px;
+  background: #ccc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+}
+
+.flying-wing-left {
+  float: left;
+  width: 80px;
+  height: 70px;
+  margin-left: -100%;
+  position: relative;
+  left: -80px;
+  background: #f66;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 13px;
+}
+
+.flying-wing-right {
+  float: left;
+  width: 80px;
+  height: 70px;
+  margin-left: -80px;
+  position: relative;
+  right: -80px;
+  background: #6f6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 13px;
+}
+
+/* 盒模型 Demo */
+.box-model-content-box,
+.box-model-border-box {
+  width: 124px;
+  height: 50px;
+  padding: 10px;
+  border: 2px solid #333;
+  margin-bottom: 12px;
+  background: #eef1ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+}
+
+.box-model-content-box {
+  box-sizing: content-box;
+}
+
+.box-model-border-box {
+  box-sizing: border-box;
+  width: 100px;
+}
+
+/* Display Demo */
+.demo-block {
+  display: block;
+  width: 100%;
+  padding: 8px;
+  background: #667eea;
+  color: white;
+  margin-bottom: 8px;
+  font-size: 13px;
+}
+
+.demo-inline-block {
+  display: inline-block;
+  padding: 8px 16px;
+  background: #6f6;
+  color: white;
+  margin-right: 8px;
+  font-size: 13px;
+}
+
+/* Position Demo */
+.position-demo-box {
+  height: 80px;
+  background: #eef1ff;
+  border: 2px dashed #667eea;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  position: relative;
+}
+
+.position-relative {
+  position: relative;
+  top: 8px;
+  left: 8px;
+  padding: 6px 12px;
+  background: #667eea;
+  color: white;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+.position-parent {
+  position: relative;
+}
+
+.position-absolute {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  padding: 6px 12px;
+  background: #f66;
+  color: white;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+/* Flex Demo */
+.flex-demo {
+  display: flex;
+  height: 100px;
+  background: #eef1ff;
+  border-radius: 8px;
+  padding: 8px;
+  margin-bottom: 12px;
+  gap: 8px;
+}
+
+.flex-center {
+  justify-content: center;
+}
+
+.flex-between {
+  justify-content: space-between;
+}
+
+.flex-align-center {
+  align-items: center;
+}
+
+.flex-item {
+  width: 50px;
+  height: 50px;
+  padding: 10px;
+  background: #667eea;
+  color: white;
+  border-radius: 4px;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Grid Demo */
+.grid-demo {
+  display: grid;
+  /* grid-template-columns: repeat(3, 1fr); */
+  grid-template-columns: 1fr 2fr 1fr;
+  gap: 8px;
+  background: #eef1ff;
+  padding: 8px;
+  border-radius: 8px;
+  grid-template-rows: auto 1fr auto;
+}
+
+.grid-item {
+  padding: 16px;
+  background: #667eea;
+  color: white;
+  border-radius: 4px;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Gap Demo */
+.gap-demo {
+  display: flex;
+  gap: 10px;
+  background: #eef1ff;
+  padding: 8px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.gap-demo.gap-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.gap-item {
+  padding: 14px;
+  background: #667eea;
+  color: white;
+  border-radius: 4px;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Inset Demo */
+.inset-demo {
+  height: 80px;
+  background: #eef1ff;
+  border: 2px dashed #667eea;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  position: relative;
+}
+
+.inset-child {
+  position: absolute;
+  inset: 8px;
+  padding: 10px 20px;
+  background: #667eea;
+  color: white;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+.inset-child.inset-custom {
+  inset: 8px 16px;
+}
+
+/* Float Demo */
+.float-demo {
+  background: #eef1ff;
+  padding: 8px;
+  border-radius: 8px;
+  min-height: 70px;
+}
+
+.float-demo::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.float-left {
+  float: left;
+  padding: 10px 16px;
+  background: #667eea;
+  color: white;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+.float-right {
+  float: right;
+  padding: 10px 16px;
+  background: #6f6;
+  color: white;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+.float-content {
+  padding: 10px;
+  font-size: 13px;
+  color: #333;
+}
+
+/* Aspect Ratio Demo */
+.aspect-demo {
+  width: 120px;
+  background: #eef1ff;
+  border: 2px dashed #667eea;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  color: #333;
+}
+
+.aspect-square {
+  aspect-ratio: 1;
+}
+
+.aspect-video {
+  aspect-ratio: 16 / 9;
+}
+
+.aspect-image {
+  aspect-ratio: 4 / 3;
+}
+
+/* 响应式设计 */
+@media (max-width: 767px) {
+  .page-cssjs {
+    flex-direction: column;
+  }
+
+  .cssjs-left {
+    display: none;
+  }
+
+  .cssjs-right {
+    flex: 1;
+    overflow-y: auto;
+    overflow-x: hidden;
+    background: #fafafa;
+  }
+
+  .cssjs-mobile-header {
+    display: block;
+  }
+
+  .cssjs-right-content {
+    padding: 16px;
+  }
+
+  .cssjs-item {
+    border: 1px solid #ebedf0;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+    padding: 16px;
+  }
+
+  .flying-wing-container {
+    padding-left: 50px;
+    padding-right: 50px;
+  }
+
+  .flying-wing-left,
+  .flying-wing-right {
+    width: 50px;
+    margin-left: -50px;
+    left: -50px;
+  }
+
+  .flying-wing-right {
+    right: -50px;
+  }
+}
+
+@media (min-width: 768px) {
+  .cssjs-left {
+    width: 20%;
+  }
+
+  .cssjs-right {
+    flex: 1;
+    overflow-y: auto;
+    overflow-x: hidden;
+    background: #fafafa;
+  }
+
+  .cssjs-mobile-header {
+    display: none;
+  }
+
+  .cssjs-right-content {
+    padding: 16px;
+  }
+}

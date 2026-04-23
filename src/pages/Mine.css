@@ -1,0 +1,214 @@
+/* ============================================ 我的页面样式 ============================================ */
+
+.page-mine {
+  display: flex;
+  height: 100%;
+  background: #fafafa;
+}
+
+/* ---- 左侧列表 ---- */
+.mine-left {
+  width: 20%;
+  background: #fff;
+  border-right: 1px solid #eee;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.mine-left-header {
+  padding: 16px 14px;
+  border-bottom: 1px solid #eee;
+  background: #f8f9fa;
+}
+
+.mine-left-header h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #333;
+  margin: 0;
+}
+
+.mine-left-list {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.mine-left-item {
+  padding: 12px 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border-left: 3px solid transparent;
+}
+
+.mine-left-item:hover {
+  background: #f5f6fa;
+}
+
+.mine-left-item.active {
+  background: #eef1ff;
+  border-left-color: #667eea;
+}
+
+.mine-left-item-name {
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #555;
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.mine-left-item.active .mine-left-item-name {
+  color: #667eea;
+  font-weight: 600;
+}
+
+/* 手机端：顶部横滑选项 */
+.mine-mobile-header {
+  display: none;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  padding: 10px 0;
+}
+
+.mine-mobile-tabs {
+  display: flex;
+  overflow-x: auto;
+  padding: 0 14px;
+  gap: 12px;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.mine-mobile-tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.mine-mobile-tab {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.mine-mobile-tab:hover {
+  background: #f5f6fa;
+}
+
+.mine-mobile-tab.active {
+  background: #eef1ff;
+  color: #667eea;
+  font-weight: 600;
+}
+
+.mine-mobile-tab-name {
+  font-size: 12px;
+}
+
+/* ---- 右侧内容 ---- */
+.mine-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #fafafa;
+}
+
+.mine-right-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px;
+  background: #fafafa;
+}
+
+.mine-item {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  border: 1px solid #ebedf0;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.mine-item-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #333;
+  margin: 0 0 12px 0;
+}
+
+.mine-item-desc {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.5;
+  margin-bottom: 16px;
+  padding: 10px 12px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border-left: 3px solid #667eea;
+}
+
+.mine-item-content {
+  margin-top: 16px;
+}
+
+/* 响应式设计 */
+@media (max-width: 767px) {
+  .page-mine {
+    flex-direction: column;
+  }
+
+  .mine-left {
+    display: none;
+  }
+
+  .mine-right {
+    flex: 1;
+    overflow-y: auto;
+    overflow-x: hidden;
+    background: #fafafa;
+  }
+
+  .mine-mobile-header {
+    display: block;
+  }
+
+  .mine-right-content {
+    padding: 16px;
+  }
+
+  .mine-item {
+    border: 1px solid #ebedf0;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+    padding: 16px;
+  }
+}
+
+@media (min-width: 768px) {
+  .mine-left {
+    width: 20%;
+  }
+
+  .mine-right {
+    flex: 1;
+    overflow-y: auto;
+    overflow-x: hidden;
+    background: #fafafa;
+  }
+
+  .mine-mobile-header {
+    display: none;
+  }
+
+  .mine-right-content {
+    padding: 16px;
+  }
+}

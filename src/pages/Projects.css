@@ -1,0 +1,308 @@
+/* ============================================ 项目页面样式 ============================================ */
+
+.page-projects {
+  display: flex;
+  height: 100%;
+  background: #fafafa;
+}
+
+/* 电脑端：左侧固定宽度列表 */
+.projects-left {
+  width: 20%;
+  background: #fff;
+  border-right: 1px solid #eee;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.projects-left-header {
+  padding: 16px 14px;
+  border-bottom: 1px solid #eee;
+  background: #f8f9fa;
+}
+
+.projects-left-header h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #333;
+  margin: 0;
+}
+
+.projects-left-list {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.projects-left-item {
+  padding: 12px 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.2s ease;
+  border-left: 3px solid transparent;
+}
+
+.projects-left-item:hover {
+  background: #f5f6fa;
+}
+
+.projects-left-item.active {
+  background: #eef1ff;
+  border-left-color: #667eea;
+  color: #667eea;
+  font-weight: 600;
+}
+
+.projects-left-item-icon {
+  font-size: 16px;
+  width: 22px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.projects-left-item-name {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* 手机端：顶部横滑选项 */
+.projects-mobile-header {
+  display: none;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  padding: 10px 0;
+}
+
+.projects-mobile-tabs {
+  display: flex;
+  overflow-x: auto;
+  padding: 0 14px;
+  gap: 12px;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.projects-mobile-tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.projects-mobile-tab {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.projects-mobile-tab:hover {
+  background: #f5f6fa;
+}
+
+.projects-mobile-tab.active {
+  background: #eef1ff;
+  color: #667eea;
+  font-weight: 600;
+}
+
+.projects-mobile-tab-icon {
+  font-size: 16px;
+}
+
+.projects-mobile-tab-label {
+  font-size: 12px;
+}
+
+/* 响应式设计 */
+@media (max-width: 767px) {
+  .page-projects {
+    flex-direction: column;
+  }
+
+  .projects-left {
+    display: none;
+  }
+
+  .projects-mobile-header {
+    display: block;
+  }
+
+  .projects-content {
+    flex: 1;
+    overflow-y: auto;
+    overflow-x: hidden;
+    background: #fafafa;
+  }
+}
+
+@media (min-width: 768px) {
+  .projects-left {
+    width: 20%;
+  }
+
+  .projects-content {
+    flex: 1;
+    overflow-y: auto;
+    overflow-x: hidden;
+    background: #fafafa;
+  }
+}
+
+/* ---- 项目页面顶部栏 ---- */
+.projects-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 14px;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  flex-shrink: 0;
+}
+
+/* ---- 选择按钮（项目页内嵌） ---- */
+.select-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 13px;
+  border-radius: 10px;
+  border: 1px solid #e0e0e0;
+  background: #f8f9fa;
+  cursor: pointer;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #333;
+  transition: all 0.2s ease;
+}
+
+.select-btn:hover {
+  background: #eef0f5;
+  border-color: #c8d0e0;
+}
+
+.select-label {
+  max-width: 100px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.chevron {
+  transition: transform 0.25s ease;
+  opacity: 0.6;
+}
+
+.chevron.open {
+  transform: rotate(180deg);
+}
+
+.menu-wrapper {
+  position: relative;
+}
+
+@keyframes menu-in {
+  from {
+    opacity: 0;
+    transform: translateY(-6px) scale(0.95);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 11px 14px;
+  border: none;
+  background: transparent;
+  color: #555;
+  font-size: 13.5px;
+  cursor: pointer;
+  transition: all 0.12s ease;
+  text-align: left;
+}
+
+.menu-item:hover {
+  background: #f5f6fa;
+  color: #333;
+}
+
+.menu-item.active {
+  background: #eef1ff;
+  color: #667eea;
+  font-weight: 600;
+}
+
+.menu-item-icon {
+  font-size: 16px;
+  width: 22px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.menu-item-text {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.check-icon {
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+/* ---- 信息按钮（内嵌） ---- */
+.info-wrapper {
+  position: relative;
+}
+
+.info-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border-radius: 50%;
+  border: none;
+  background: #eef1ff;
+  color: #667eea;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.info-btn:hover {
+  background: #dfe4ff;
+}
+
+@keyframes info-in {
+  from {
+    opacity: 0;
+    transform: translateY(-6px) scale(0.97);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* ---- 内容区 ---- */
+.projects-content {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  background: #fafafa;
+}

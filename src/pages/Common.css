@@ -1,0 +1,31 @@
+/* ============================================ 通用页面样式 ============================================ */
+
+/* ---- 占位页面 ---- */
+.page-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 40px 20px;
+  text-align: center;
+  background: #fafafa;
+}
+
+.placeholder-icon {
+  font-size: 56px;
+  margin-bottom: 16px;
+  opacity: 0.85;
+}
+
+.page-placeholder h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.page-placeholder p {
+  font-size: 14px;
+  color: #999;
+}

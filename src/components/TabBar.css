@@ -1,0 +1,49 @@
+/* ============================================
+   底部 TabBar
+   ============================================ */
+
+.tab-bar {
+  display: flex;
+  align-items: stretch;
+  justify-content: space-around;
+  background: #fff;
+  border-top: 1px solid #eee;
+  flex-shrink: 0;
+  padding-bottom: env(safe-area-inset-bottom);
+  box-shadow: 0 -1px 8px rgba(0,0,0,0.04);
+}
+
+.tab-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  flex: 1;
+  padding: 6px 0 4px;
+  text-decoration: none;
+  color: #999;
+  transition: color 0.2s ease;
+  -webkit-tap-highlight-color: transparent;
+  position: relative;
+}
+
+.tab-item:active { opacity: 0.65; }
+
+.tab-item.active { color: #667eea; }
+
+.tab-item svg {
+  transition: transform 0.2s ease;
+}
+
+.tab-item.active svg { transform: scale(1.08); }
+
+.tab-label {
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}
+
+.tab-item.active .tab-label {
+  font-weight: 650;
+}
